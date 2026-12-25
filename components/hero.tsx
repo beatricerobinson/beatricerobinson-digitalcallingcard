@@ -1,3 +1,4 @@
+
 import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react'
 import { buttonVariants } from '@/components/ui/button'
 import { GitHubIcon } from '@/components/github-icon'
@@ -6,9 +7,11 @@ import { GITHUB_URL, LINKEDIN_URL } from '@/lib/site'
 import { cn } from '@/lib/utils'
 
 const roles = [
-  'Data Analytics & Program Operations',
-  'Healthcare & Workforce Insights',
-  'Compliance & Emerging AI',
+  'Senior Program Analyst',
+  'Management Analysis',
+  'Healthcare Operations',
+  'Workforce Analytics',
+  'Power BI',
 ]
 
 export function Hero() {
@@ -53,7 +56,7 @@ export function Hero() {
           </p>
 
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-pretty text-muted-foreground md:text-xl">
-            I turn healthcare and workforce data into clearer reporting, stronger program controls, and better decisions, while exploring practical uses for AI.
+            I support executive healthcare operations and medical staff programs through management analysis, workforce analytics, Power BI reporting, and practical process improvement.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-3">
