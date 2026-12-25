@@ -1,3 +1,4 @@
+
 import { Activity, BarChart3, Sparkles, Workflow } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
@@ -5,27 +6,27 @@ import { SectionHeading } from '@/components/section-heading'
 const focusAreas = [
   {
     icon: Activity,
-    title: 'Healthcare Analytics',
+    title: 'Healthcare Operations',
     description:
-      'Healthcare operations, provider data, workforce analytics, compensation analysis, and data quality.',
-  },
-  {
-    icon: Sparkles,
-    title: 'AI & Emerging Technology',
-    description:
-      'Oracle AI, Oracle Fusion AI Agent, Microsoft Copilot, and AI-assisted development.',
-  },
-  {
-    icon: BarChart3,
-    title: 'Data & Business Intelligence',
-    description:
-      'SQL, MySQL, R, Power BI, Excel, KNIME, dashboards, and data visualization.',
+      'Federal healthcare administration, medical staff programs, credentialing, privileging, and health informatics.',
   },
   {
     icon: Workflow,
-    title: 'Program Operations',
+    title: 'Management Analysis',
     description:
-      'Program administration, process improvement, compliance, executive reporting, and stakeholder collaboration.',
+      'Program analysis, performance-based compensation, market research, executive reporting, and process improvement.',
+  },
+  {
+    icon: BarChart3,
+    title: 'Workforce Analytics',
+    description:
+      'SQL, R, Power BI, Excel, data visualization, dashboards, and analytical reporting.',
+  },
+  {
+    icon: Sparkles,
+    title: 'Health Equity & Research',
+    description:
+      'Applying technology and analytical methods to healthcare challenges, population health, and health equity.',
   },
 ]
 
@@ -37,7 +38,7 @@ export function About() {
           <div>
             <SectionHeading index="01" eyebrow="About" title="What I Do" id="about-title" className="mb-6 md:mb-6" />
             <p className="leading-relaxed text-pretty text-muted-foreground">
-              Data Analytics and Program Operations professional with 8+ years of experience supporting compliance-driven programs across federal healthcare, managed care, and health insurance environments. My experience covers healthcare operations, provider credentialing, physician compensation, workforce analytics, data quality, compliance, program administration, and executive reporting. I use data, technology, and emerging AI tools to identify problems, strengthen processes and controls, improve reporting, and support evidence-based organizational decisions.
+              I am a healthcare administration and data analytics professional focused on advancing healthcare delivery through data-informed decisions. As a Medical Administrative Specialist in the Office of the Chief of Staff at the Veterans Health Administration, I support executive operations and medical staff programs, including the Medical Staff Market Pay Program for 438+ physicians and dentists. My work includes performance-based compensation initiatives, market research, executive reports, dashboards, tracking tools, and SharePoint resources. My federal healthcare experience spans health systems administration, credentialing and privileging, health informatics, program analysis, and healthcare operations. I use SQL, R, Power BI, Excel, data visualization, and analytical reporting, and I am interested in applying technology and research to population health and health equity.
             </p>
           </div>
 
