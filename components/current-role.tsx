@@ -1,3 +1,4 @@
+
 import { BarChart3, MapPin } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
@@ -27,9 +28,9 @@ export function CurrentRole() {
                 San Antonio, Texas
               </p>
               <p className="mt-6 max-w-2xl leading-relaxed text-pretty text-muted-foreground">
-                Supporting the VA Physician Staff Market Pay Program for 441+ physicians and
-                dentists while using data, technology, and process improvement to improve
-                compensation tracking, reporting, and audit readiness.
+                Supporting executive operations and the VA Medical Staff Market Pay Program for
+                438+ physicians and dentists through compensation initiatives, market research,
+                reporting, and practical program improvements.
               </p>
             </div>
 
