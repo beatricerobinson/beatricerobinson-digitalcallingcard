@@ -1,9 +1,10 @@
+
 import { Reveal } from '@/components/reveal'
 import { SectionHeading } from '@/components/section-heading'
 
 const stats = [
   {
-    value: '441+',
+    value: '438+',
     label: 'Physicians & dentists supported through VA compensation program administration',
   },
   { value: '800+', label: 'VistA user accounts remediated' },
