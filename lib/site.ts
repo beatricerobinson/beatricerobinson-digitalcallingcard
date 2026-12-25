@@ -1,5 +1,5 @@
 export const GITHUB_URL = 'https://github.com/beatricerobinson'
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/bearobin/'
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/beatricejrobinson/'
 
 export const NAV_LINKS = [
   { href: '#about', label: 'About' },
