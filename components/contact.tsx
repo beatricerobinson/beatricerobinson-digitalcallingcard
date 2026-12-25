@@ -1,3 +1,4 @@
+
 import { ArrowUpRight } from 'lucide-react'
 import { buttonVariants } from '@/components/ui/button'
 import { GitHubIcon } from '@/components/github-icon'
@@ -19,10 +20,10 @@ export function Contact() {
               07 — Contact
             </p>
             <h2 id="contact-title" className="text-3xl font-semibold tracking-tight text-balance md:text-5xl">
-              {"Let's Build Something With Data + AI"}
+              Let's Advance Healthcare With Data
             </h2>
             <p className="mt-6 leading-relaxed text-pretty text-ink-foreground/75 md:text-lg">
-              {"I'm interested in opportunities where data, healthcare, technology, and AI can come together to solve meaningful organizational problems."}
+              I'm interested in connecting healthcare, technology, analytics, and research to improve healthcare delivery, population health, and health equity.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
               <a
